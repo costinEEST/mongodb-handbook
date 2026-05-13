@@ -1,2 +1,1 @@
-# mongodb-handbook
-Structured learning/reference
+# [Data modeling patterns](./patterns.md)
